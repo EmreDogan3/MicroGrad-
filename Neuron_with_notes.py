@@ -5,7 +5,7 @@ Created on Mon Dec  7 16:47:30 2026
 
 @author: emre
 """
-from engine import Value
+from engine_with_notes import Value
 import random
 
 class Neuron:
