@@ -65,7 +65,7 @@ loss = (f(x) - ds[0])**2
 print(loss)
 
 
-
+#zero grad function
 def zero_grad(parameters):
     for p in parameters:
         p.grad = 0.0
