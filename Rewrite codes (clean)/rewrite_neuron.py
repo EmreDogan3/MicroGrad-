@@ -6,7 +6,7 @@ Created on Tue Dec  8 13:55:18 2026
 @author: emre
 """
 
-from rewrite import Value
+from rewrite_engine import Value
 import random
 
 class Neuron:
